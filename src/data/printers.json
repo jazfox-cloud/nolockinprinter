@@ -1,26 +1,26 @@
 [
   {
     "slug": "brother-mfc-j4335dw",
-    "name": "Brother INKvestment Tank MFC-J4335DW",
+    "name": "Brother INKvestment Tank MFC-J4335DW (discontinued owner reference)",
     "categories": ["no-subscription", "color", "all-in-one"],
     "region": "United States",
-    "lastVerified": "2026-07-22",
+    "lastVerified": "2026-11-18",
     "evidenceBasis": "Published Brother U.S. product, supplies, and Refresh subscription documentation. Not independently tested.",
-    "summary": "A color inkjet all-in-one that uses Brother LC406 cartridges and offers USB, Wi-Fi, and Wi-Fi Direct. Brother markets it as Refresh subscription-ready, but also sells ordinary LC406 cartridges for the model.",
-    "bestFor": "A home office that needs color, scanning, copying, fax, automatic two-sided printing, and a documented path to buy ordinary cartridges instead of joining a print plan.",
-    "notFor": "Buyers who want refill bottles, Ethernet, or proof that third-party cartridges will keep working after future firmware changes.",
+    "summary": "A discontinued color inkjet all-in-one retained as an owner reference for LC406 cartridges, USB, Wi-Fi, and Wi-Fi Direct—not as a current purchase recommendation.",
+    "bestFor": "Existing owners who need documented information about LC406 cartridges, Refresh cancellation, or the model’s published connections.",
+    "notFor": "New buyers; Brother marks this U.S. model discontinued. It also is not evidence that third-party cartridges will keep working after future firmware changes.",
     "pros": [
       "Brother documents standard and high-yield LC406 replacement cartridges outside the Refresh program.",
       "USB, Wi-Fi Direct, AirPrint, and Mopria provide several documented printing paths.",
       "Automatic duplex printing and print/copy/scan/fax functions are documented."
     ],
     "limitations": [
-      "The U.S. product summary omits Linux, but Brother’s support site provides Linux print and scan packages. Check the package architecture and installation instructions; we have not tested them.",
+      "Brother marks this U.S. model discontinued; use this entry only for existing-owner supply and compatibility questions.",
       "Refresh subscription cartridges may stop working after cancellation; Brother tells users to have non-Refresh cartridges ready.",
       "No official source reviewed promises support for third-party ink or protection from future firmware restrictions."
     ],
-    "noLockInRelation": "The relevant advantage is choice between documented retail LC406 cartridges and an optional Refresh plan—not freedom from a proprietary cartridge family. Local USB and Wi-Fi Direct reduce cloud dependence, but we did not verify first-time setup without an account.",
-    "dataBoundary": "Manufacturer documentation confirms interfaces, functions, consumables, warranty, and subscription behavior. We did not test setup, cancellation, firmware, print quality, yield, reliability, or non-Brother supplies.",
+    "noLockInRelation": "For existing owners, the relevant evidence is the documented choice between retail LC406 cartridges and an optional Refresh plan—not freedom from a proprietary cartridge family. Local USB and Wi-Fi Direct reduce cloud dependence, but we did not verify first-time setup without an account.",
+    "dataBoundary": "Brother marked the U.S. MFC-J4335DW discontinued on November 18, 2026. Manufacturer documentation confirms the retained interfaces, consumables, warranty, and subscription behavior; we did not test setup, cancellation, firmware, print quality, yield, reliability, or non-Brother supplies.",
     "specs": [
       {"label": "Print technology / color", "value": "Color inkjet", "sources": ["brother-product"]},
       {"label": "Functions", "value": "Print, copy, scan, and fax; color and black-and-white", "sources": ["brother-product"]},
@@ -53,7 +53,7 @@
     "name": "Epson EcoTank ET-2850",
     "categories": ["no-subscription", "refillable", "color", "all-in-one"],
     "region": "United States",
-    "lastVerified": "2026-07-22",
+    "lastVerified": "2026-11-18",
     "evidenceBasis": "Published Epson U.S. support documentation and ET-2850 user guide. Not independently tested.",
     "summary": "A color inkjet all-in-one with refillable tanks, automatic two-sided printing, USB, Wi-Fi, Wi-Fi Direct, and a 100-sheet rear feeder.",
     "bestFor": "A household that wants refill bottles instead of cartridges and can live with a rear paper feeder, flatbed scanner, and wireless rather than Ethernet networking.",
@@ -100,26 +100,26 @@
   },
   {
     "slug": "canon-pixma-g3270",
-    "name": "Canon MegaTank PIXMA G3270",
+    "name": "Canon MegaTank PIXMA G3270 (owner reference)",
     "categories": ["no-subscription", "refillable", "color", "all-in-one"],
     "region": "United States",
     "lastVerified": "2026-07-22",
     "evidenceBasis": "Published Canon U.S. product specifications and support documentation. Not independently tested.",
-    "summary": "A color MegaTank all-in-one with refillable GI-21 bottles, USB, dual-band Wi-Fi, Wireless Direct, a flatbed scanner, and a 100-sheet rear tray.",
-    "bestFor": "A home user who values refillable tanks, straightforward print/copy/scan functions, dual-band Wi-Fi, and Wireless Direct more than speed or automatic duplexing.",
-    "notFor": "Buyers who need automatic two-sided printing, an automatic document feeder, Ethernet, or official proof of unrestricted third-party ink use.",
+    "summary": "A no-longer-available U.S. MegaTank model retained as an owner reference for GI-21 bottles, USB, dual-band Wi-Fi, and Wireless Direct—not as a current purchase recommendation.",
+    "bestFor": "Existing owners who need documented GI-21 supply, connection, or compatibility information.",
+    "notFor": "New buyers; Canon says this U.S. model is no longer available. It also is not evidence of unrestricted third-party ink use.",
     "pros": [
       "Canon identifies the GI-21 bottle family and fill volumes in its U.S. specifications.",
       "USB, 2.4/5 GHz Wi-Fi, and Wireless Direct are documented.",
       "AirPrint, Mopria, Canon PRINT, and Chromebook compatibility are listed."
     ],
     "limitations": [
-      "Document printing is simplex only; automatic duplex is not listed.",
+      "Canon says this U.S. model is no longer available; use this entry only for existing-owner supply and compatibility questions.",
       "Scanning is single-sided flatbed only, with no automatic document feeder.",
       "Canon labels the printer ARS-capable, but this does not prove the printer is free of every account, app, or platform dependency."
     ],
-    "noLockInRelation": "Refillable GI-21 bottles and local USB/Wireless Direct paths reduce reliance on cartridge subscriptions and cloud printing. The printer remains tied to a specific ink system and Canon software ecosystem; no reviewed official source guarantees third-party ink compatibility or permanent policy behavior.",
-    "dataBoundary": "Canon's U.S. specifications support the listed hardware facts. We did not test setup, ARS enrollment, account requirements, ink compatibility, firmware, print quality, yield, or reliability.",
+    "noLockInRelation": "For existing owners, refillable GI-21 bottles and local USB/Wireless Direct paths reduce reliance on cartridge subscriptions and cloud printing. The printer remains tied to a specific ink system and Canon software ecosystem; no reviewed official source guarantees third-party ink compatibility or permanent policy behavior.",
+    "dataBoundary": "Canon marked the U.S. PIXMA G3270 no longer available on November 18, 2026. Its U.S. specifications support the retained hardware facts; we did not test setup, ARS enrollment, account requirements, ink compatibility, firmware, print quality, yield, or reliability.",
     "specs": [
       {"label": "Print technology / color", "value": "Color inkjet with four-color continuous ink supply system", "sources": ["canon-support"]},
       {"label": "Functions", "value": "Print, copy, and single-sided flatbed scan", "sources": ["canon-support"]},
@@ -143,6 +143,7 @@
     ],
     "sources": [
       {"id": "canon-support", "title": "Canon support and technical specifications for PIXMA G3270", "url": "https://www.usa.canon.com/support/p/pixma-g3270"},
+      {"id": "canon-product", "title": "Canon U.S. PIXMA G3270 product status", "url": "https://www.usa.canon.com/shop/p/pixma-g3270"},
       {"id": "canon-ars", "title": "Canon Automatic Replenishment Service information", "url": "https://www.usa.canon.com/ink-paper-toner/printer-ink-subscription-plans/ink-and-toner-cartridge-automatic-replenishment-service"}
     ]
   },

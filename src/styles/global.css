@@ -424,6 +424,39 @@ p {
   background: var(--paper);
 }
 
+.seasonal-caption {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.seasonal-check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-radius: 0 0 8px 8px;
+  background: var(--paper);
+}
+
+.seasonal-check-card {
+  min-width: 0;
+  padding: 24px;
+}
+
+.seasonal-check-card + .seasonal-check-card {
+  border-left: 1px solid var(--line);
+}
+
+.seasonal-check-card p {
+  color: #4c5652;
+}
+
 table {
   width: 100%;
   min-width: 860px;
@@ -729,7 +762,13 @@ tr:last-child td {
 
   .grid-2,
   .grid-3,
-  .split {
+  .split,
+  .seasonal-check-grid {
     grid-template-columns: 1fr;
+  }
+
+  .seasonal-check-card + .seasonal-check-card {
+    border-top: 1px solid var(--line);
+    border-left: 0;
   }
 }

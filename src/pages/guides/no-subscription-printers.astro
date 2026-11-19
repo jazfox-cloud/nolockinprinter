@@ -9,7 +9,7 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
 >
   <div class="article">
     <p class="eyebrow" style="color: var(--amber);">Buyer guide</p>
-    <h1>Four no-subscription printer options, checked against official documents.</h1>
+    <h1>No-subscription printer evidence, checked against official documents.</h1>
     <p class="lead">
       “Subscription optional” is only one part of ownership. This guide also checks ordinary supplies, local connections, account boundaries, support material, and what the manufacturer does not promise.
     </p>
@@ -19,12 +19,12 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
     <div class="container">
       <div class="section-head">
         <div><p class="eyebrow" style="color: var(--amber);">Quick comparison</p><h2>Start with the job you need to do</h2></div>
-        <p>These are four different options, not an overall ranking. Hardware and supply details below summarize the July 22, 2026 reviews; Linux download evidence was added on September 18. Account-free setup has not been verified for any of the four.</p>
+        <p>Brother HL-L2460DW and standard Epson ET-2850 are current purchase checks. Canon G3270 and Brother MFC-J4335DW are discontinued historical references for owners’ supplies and compatibility, not current buying recommendations. Account-free setup remains unverified.</p>
       </div>
       <div class="actions" aria-label="Choose a printing need">
         <a class="button" href="#brother-hl-l2460dw">Black-and-white documents</a>
         <a class="button" href="#epson-ecotank-et-2850">Refillable color + duplex</a>
-        <a class="button" href="#brother-mfc-j4335dw">Color + document feeder</a>
+        <a class="button" href="#brother-mfc-j4335dw">Discontinued MFC reference</a>
         <a class="button" href="/guides/linux-compatible-printers/">Linux printing or scanning</a>
       </div>
       <p class="evidence-note">On smaller screens, scroll the comparison sideways. Each model links to its detailed evidence and official sources below.</p>
@@ -35,12 +35,37 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
           <tbody>
             <tr><th scope="row"><a href="#brother-hl-l2460dw">Brother HL-L2460DW</a><br />Text documents</th><td>Black-and-white laser</td><td>No scanner</td><td>Yes</td><td>TN830-family toner; separate DR830 drum</td><td>Not verified</td><td>No color or copying</td></tr>
             <tr><th scope="row"><a href="#epson-ecotank-et-2850">Epson ET-2850</a><br />Refillable color with duplex</th><td>Color inkjet</td><td>Flatbed; no ADF</td><td>Yes</td><td>Refill bottles</td><td>Not verified</td><td>Check the suffix: ET-2850U has different subscription requirements</td></tr>
-            <tr><th scope="row"><a href="#canon-pixma-g3270">Canon G3270</a><br />Refillable color with dual-band Wi-Fi</th><td>Color inkjet</td><td>Flatbed; no ADF</td><td>No</td><td>GI-21 bottles</td><td>Not verified</td><td>No automatic duplex or Ethernet</td></tr>
-            <tr><th scope="row"><a href="#brother-mfc-j4335dw">Brother MFC-J4335DW</a><br />Color office documents</th><td>Color inkjet</td><td>Scanner and ADF; do not assume duplex scanning</td><td>Yes</td><td>LC406 retail cartridges</td><td>Not verified</td><td>Cartridges rather than refill bottles; no Ethernet</td></tr>
+            <tr><th scope="row"><a href="#canon-pixma-g3270">Canon G3270</a><br />Discontinued owner reference</th><td>Color inkjet</td><td>Flatbed; no ADF</td><td>No</td><td>GI-21 bottles</td><td>Not verified</td><td>No longer available as a current Canon U.S. purchase</td></tr>
+            <tr><th scope="row"><a href="#brother-mfc-j4335dw">Brother MFC-J4335DW</a><br />Discontinued owner reference</th><td>Color inkjet</td><td>Scanner and ADF; do not assume duplex scanning</td><td>Yes</td><td>LC406 retail cartridges</td><td>Not verified</td><td>Discontinued; not a current purchase recommendation</td></tr>
           </tbody>
         </table>
       </div>
       <p><a href="#accounts-and-offline-use">Need no account or no internet?</a> · <a href="#occasional-printing">Only print occasionally?</a> · <a href="/guides/print-after-cancelling-hp-instant-ink/">Already cancelling Instant Ink?</a></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="seasonal-purchase-check">
+    <div class="container">
+      <div class="section-head">
+        <div><p class="eyebrow" style="color: var(--amber);">Black Friday printer buying check</p><h2>Before choosing a sale listing, verify the exact model and supply path</h2></div>
+        <p>This is a Black Friday buying check, not a deals list. We do not track live prices, retailer stock, or offers. A similar-looking model can have a different subscription and supply arrangement.</p>
+      </div>
+      <p class="seasonal-caption">U.S. model distinctions checked against the manufacturers’ published information on November 18, 2026.</p>
+      <div class="seasonal-check-grid" aria-label="Seasonal printer purchase checks">
+        <article class="seasonal-check-card">
+          <h3>Brother HL-L2460DW</h3>
+          <p><strong>Before buying:</strong> confirm it is the print-only monochrome model and that color, copying, and scanning are not required.</p>
+          <p><strong>Supplies and subscription:</strong> Brother lists TN830, TN830XL, or TN830V toner and a separate DR830 drum. It is Refresh subscription-ready; enrollment is separate, and Brother says a cancelled subscription cartridge can deactivate and need replacement with a non-Refresh supply.</p>
+          <p><a href="https://www.brother-usa.com/p/laser-printers/HLL2460DW">Official model details</a></p>
+        </article>
+        <article class="seasonal-check-card">
+          <h3>Epson EcoTank ET-2850</h3>
+          <p><strong>Before buying:</strong> match the suffix and color: the standard U.S. white and black retail models are C11CJ63202 and C11CJ63201. Do not substitute ET-2850U.</p>
+          <p><strong>Supplies and subscription:</strong> the standard ET-2850 uses T502 replacement bottles. ET-2850U is a different ReadyPrint subscription model; its support materials identify a service/account boundary and Epson 570 ink.</p>
+          <p><a href="https://epson.com/For-Work/Printers/Inkjet/EcoTank-ET-2850-Wireless-Color-All-in-One-Cartridge-Free-Supertank-Printer-with-Scan%2C-Copy-and-Auto-2-sided-Printing/p/C11CJ63202">Standard ET-2850 details</a> · <a href="https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2850U-for-ReadyPrint/s/SPT_C11CJ63204">ET-2850U support</a></p>
+        </article>
+      </div>
+      <p class="evidence-note">Neither manufacturer source promises unrestricted third-party supplies or unchanged firmware behavior. Treat a listing’s price, stock, bundle, seller, and any “no lock-in” claim as unverified until you check that exact listing and model number. For older reviews below, recheck current availability before purchase.</p>
     </div>
   </section>
 
@@ -49,9 +74,9 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
       <div class="section-head">
         <div>
           <p class="eyebrow" style="color: var(--amber);">Sourced model reviews</p>
-          <h2>Different strengths, different limits</h2>
+          <h2>Current purchase checks and historical owner references</h2>
         </div>
-        <p>The full U.S. model reviews date from July 22, 2026; the MFC-J4335DW Linux download correction was checked September 18. Other model fields have not been reverified for this update. These are document reviews, not independent product tests.</p>
+        <p>Brother HL-L2460DW and standard Epson ET-2850 remain the current purchase checks. Brother marks MFC-J4335DW discontinued, and Canon marks G3270 no longer available; their entries preserve supply and compatibility evidence for existing owners only. These are document reviews, not independent product tests.</p>
       </div>
       <PrinterGuide />
     </div>
@@ -77,7 +102,7 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
 
     <section class="article-section" id="accounts-and-offline-use">
       <h2>Can I use these printers without an account or internet?</h2>
-      <p>We have not verified account-free first-time setup for these four models. Their reviewed documentation lists local connections, but that alone does not prove that setup, scanning, or maintenance never asks for an account.</p>
+      <p>We have not verified account-free first-time setup for these reviewed models. Their documentation lists local connections, but that alone does not prove that setup, scanning, or maintenance never asks for an account. The G3270 and MFC-J4335DW notes below are for existing owners, not new buyers.</p>
       <ul>
         <li><strong>MFC-J4335DW:</strong> USB and Wi-Fi Direct are documented. Account-free setup and every scan workflow remain untested.</li>
         <li><strong>ET-2850:</strong> the standard model documents USB and Wi-Fi Direct; optional Epson Connect cloud services are a separate path. Do not apply these notes to ET-2850U.</li>
@@ -89,7 +114,7 @@ import PrinterGuide from '../../components/PrinterGuide.astro';
 
     <section class="article-section" id="occasional-printing">
       <h2>What if I print only a few times a month?</h2>
-      <p>Start by deciding whether you actually need color and scanning. If your jobs are black-and-white documents, compare the HL-L2460DW with the cost of a separate scanner if needed. If color matters, compare the two refillable models and the MFC-J4335DW, then read the exact model’s storage and maintenance instructions before choosing.</p>
+      <p>Start by deciding whether you actually need color and scanning. If your jobs are black-and-white documents, compare the HL-L2460DW with the cost of a separate scanner if needed. For color, use the standard ET-2850 purchase check and confirm the exact suffix; the discontinued G3270 and MFC-J4335DW entries below are not current-buying alternatives.</p>
       <p>Do not choose on bottle or cartridge price alone. Include the purchase price, replacement supplies, a separate drum where applicable, maintenance, and the functions you would otherwise buy separately. This guide has no current price survey or tested cost-per-page comparison, so it does not claim a cheapest option or promise an idle period with no maintenance.</p>
     </section>
 
