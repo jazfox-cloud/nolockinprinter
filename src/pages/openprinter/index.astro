@@ -1,35 +1,42 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import OpenPrinterStatus from '../../components/OpenPrinterStatus.astro';
 import openprinter from '../../data/openprinter.json';
 ---
 
 <SiteLayout
-  title="OpenPrinter Status Tracker"
-  description="Can you buy OpenPrinter yet? Track the planned autumn 2026 crowdfunding launch, pending price and shipping details, and practical alternatives."
+  title="OpenPrinter Release Date and Availability"
+  description="See the last confirmed Crowd Supply status, what is still unknown about price and shipping, and how to check alternatives by exact model."
 >
   <div class="article">
     <p class="eyebrow" style="color: var(--amber);">OpenPrinter tracker</p>
-    <h1>OpenPrinter is interesting. It is not a finished buying option yet.</h1>
+    <h1>Can you buy OpenPrinter yet?</h1>
     <p class="lead">
-      The team plans an autumn 2026 crowdfunding launch. Here is what you can buy now, what is still a plan, and which details have not been announced.
+      We could not verify a live campaign or purchase option on December 7, 2026. On November 30, our last successful check, Crowd Supply listed OpenPrinter as “Coming Soon” and offered update sign-ups, not orders.
     </p>
   </div>
 
   <article class="article">
     <section class="article-section">
-      <h2>Can I buy OpenPrinter now?</h2>
-      <p>As checked on September 18, 2026, Crowd Supply still lists the project as “Coming Soon” with an update signup. It does not yet offer a live campaign purchase on that page.</p>
+      <h2>How to check whether orders are open</h2>
+      <p>Open the <a href="https://www.crowdsupply.com/open-tools/openprinter">official Crowd Supply project page</a>. A notification sign-up is not a pledge or an order. If a campaign is live, check what each pledge includes and whether it ships to your country before paying. An access check blocked our December 7 read; it does not tell us whether the campaign has opened.</p>
       <h2>When will OpenPrinter launch?</h2>
-      <p>The <a href="https://www.crowdsupply.com/open-tools/openprinter/updates/on-the-road-to-launch">September 17 team update</a> targets a crowdfunding launch in autumn 2026. An exact launch date and shipping date have not been announced in the reviewed sources. Crowdfunding launch and delivery are separate milestones.</p>
-      <h2>How much will it cost?</h2>
-      <p>Final pricing is still pending. The team says it will share pricing, the roadmap, complete specifications, and the official launch date in a future update. We have no verified retail price or delivery estimate to compare with printers available today.</p>
+      <p>The <a href="https://www.crowdsupply.com/open-tools/openprinter/updates/on-the-road-to-launch">September 17 team update</a> set an autumn 2026 crowdfunding target, not a confirmed date. We do not have a verified launch date.</p>
+      <h2>What about price and shipping?</h2>
+      <p>We could not confirm a final price or shipping date. If pledges open, check the total for your country and whether the delivery date is an estimate. A campaign opening is not a shipping date.</p>
     </section>
   </article>
 
   <section class="section alt">
     <div class="container split">
-      <OpenPrinterStatus />
+      <div class="panel">
+        <div class="panel-inner">
+          <h2>Project sources and limits</h2>
+          <ul class="source-list">
+            {openprinter.officialLinks.map((link) => <li><a href={link.url}>{link.label}</a></li>)}
+          </ul>
+          <p class="evidence-note">{openprinter.dataBoundary}</p>
+        </div>
+      </div>
       <div class="panel">
         <div class="panel-inner">
           <p class="eyebrow" style="color: var(--amber);">What to watch</p>
@@ -56,17 +63,20 @@ import openprinter from '../../data/openprinter.json';
     </section>
 
     <section class="article-section">
-      <h2>What to buy while waiting</h2>
-      <p>
-        If you need a printer now, the safer path is to choose a mature no-subscription or refillable model and keep OpenPrinter on a watchlist.
-      </p>
+      <h2>Need a printer now? Check stock separately</h2>
+      <p>Neither U.S. manufacturer page confirmed stock on December 7. These are models to compare, not in-stock recommendations:</p>
+      <ul>
+        <li><a href="https://www.brother-usa.com/p/laser-printers/HLL2460DW">Brother HL-L2460DW</a> for black-and-white documents: Brother’s U.S. page displayed “Out of stock.” We did not verify retailer stock or delivery.</li>
+        <li><a href="https://epson.com/For-Work/Printers/Inkjet/EcoTank-ET-2850-Wireless-Color-All-in-One-Cartridge-Free-Supertank-Printer-with-Scan%2C-Copy-and-Auto-2-sided-Printing/p/C11CJ63202">Epson EcoTank ET-2850, white (C11CJ63202)</a> for refillable color: Epson’s U.S. page displayed “Out of Stock” and “Where to Buy.” That does not establish stock at another seller or for another variant.</li>
+      </ul>
+      <p>Use the <a href="/guides/no-subscription-printers/">no-subscription buying guide</a> to check the exact model suffix and ordinary replacement supplies. Then confirm the seller’s stock, ship-to ZIP code and delivery date. We did not verify an in-stock color substitute.</p>
     </section>
   </article>
 
   <section class="section">
     <div class="container">
       <div class="callout">
-        Need a printer now? Read the <a href="/openprinter/alternatives/">OpenPrinter alternatives decision guide</a> or the <a href="/guides/no-subscription-printers/">field-sourced model reviews</a>.
+        For a side-by-side comparison, read the <a href="/openprinter/alternatives/">OpenPrinter alternatives decision guide</a>. Treat it as a feature comparison, not a live stock list.
       </div>
     </div>
   </section>
